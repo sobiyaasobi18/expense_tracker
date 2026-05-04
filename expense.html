@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> go </title>
+</head>
+<body>
+  <h1> Expense enter </h1>
+
+    <label for = "expense">Expense Name :</label>
+    <input type = "name" id = "expense" placeholder = "enter expense name  " required/><br><br>
+
+    <label for = "amound"> Amound :</label>
+    <input type = "number" id = "amound" placeholder = "0.00 LKR" required/><br><br>
+
+    <label for = "category"> Category :</label> 
+    <select id = "category" required>
+    <option value = "" selected> Select category </option>
+         
+        <option value = "food"> Food </option>
+        <option value = "transport"> Transport </option>
+        <option value ="entertainment"> Entertainment </option>
+        <option value =" other"> Other </option> </select><br> <br>
+
+      <label> Date :</label>
+      <input type = "date" id = "date" placeholder = "date" required/><br> <br> 
+
+      <button onclick = "window.location.href = 'report.html'"> Add expense </button>
+    
+</body>
+</html>
